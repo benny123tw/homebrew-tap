@@ -1,8 +1,8 @@
 # The release workflow of benny123tw/kanban writes this file to the tap from homebrew/kanban.rb.
 # Change it there. The next release overwrites any change made in the tap.
 cask "kanban" do
-  version "0.6.0"
-  sha256 "61fa2bcd130b4284fd371c66b08c3bee3a7bf6cedd742c29bc099602899a6b4b"
+  version "0.7.0"
+  sha256 "16196ad045a11e8199057efaf83734ee1c2349941bc5b91fc8cd2c51586b3e02"
 
   url "https://github.com/benny123tw/kanban/releases/download/v#{version}/Kanban-#{version}.dmg"
   name "Kanban"
@@ -51,7 +51,9 @@ cask "kanban" do
     macOS blocks the first launch, because Kanban is not notarized. Open Kanban once,
     then choose Open Anyway in System Settings > Privacy & Security.
 
-    `brew uninstall --zap` uses ~/.kanban/bin/kan to remove Kanban's hooks from your
-    agents. If you deleted kan by hand, check the agent configs for `kanban-hook`.
+    `brew uninstall --zap` uses ~/.kanban/bin/kan to remove Kanban's hooks and
+    instructions from your agents. If you deleted kan by hand, check the agent configs
+    for `kanban-hook`. If ~/.kanban/instructions.json exists, it lists the files with
+    Kanban's instructions. Delete only Kanban's text from them.
   EOS
 end
