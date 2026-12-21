@@ -1,8 +1,8 @@
 # The release workflow of benny123tw/kanban writes this file to the tap from homebrew/kanban.rb.
 # Change it there. The next release overwrites any change made in the tap.
 cask "kanban" do
-  version "0.10.0"
-  sha256 "deae5a82fae4df3da5eab5789db0e86d9c3dbe009a23f2bf97b196c5b6121f81"
+  version "0.11.0"
+  sha256 "0b242106c1b593400f845f0b6f6057cb65136074a0c0ea1bb8a80b2ce910d285"
 
   url "https://github.com/benny123tw/kanban/releases/download/v#{version}/Kanban-#{version}.dmg"
   name "Kanban"
